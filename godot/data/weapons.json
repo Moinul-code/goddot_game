@@ -1,0 +1,423 @@
+{
+  "weapons": {
+    "p92": {
+      "id": "p92",
+      "name": "P92",
+      "ammoType": "9mm",
+      "slotType": "pistol",
+      "tier": 1,
+      "dmg": 35,
+      "hsMult": 2,
+      "rate": 0.16,
+      "mag": 15,
+      "reload": 1.5,
+      "speed": 120,
+      "drop": 7.5,
+      "auto": false,
+      "pellets": 1,
+      "spreadHip": 0.022,
+      "spreadAds": 0.008,
+      "recoilP": 0.016,
+      "recoilY": 0.008,
+      "adsFov": 60,
+      "range": 95,
+      "color": 6583435,
+      "sound": "pistol"
+    },
+    "s1897": {
+      "id": "s1897",
+      "name": "S1897",
+      "ammoType": "12g",
+      "slotType": "primary",
+      "tier": 2,
+      "dmg": 22,
+      "hsMult": 1.5,
+      "rate": 0.72,
+      "mag": 5,
+      "reload": 2.6,
+      "speed": 105,
+      "drop": 9,
+      "auto": false,
+      "pellets": 8,
+      "spreadHip": 0.068,
+      "spreadAds": 0.044,
+      "recoilP": 0.055,
+      "recoilY": 0.02,
+      "adsFov": 60,
+      "range": 45,
+      "color": 7877903,
+      "sound": "shotgun"
+    },
+    "vector": {
+      "id": "vector",
+      "name": "VECTOR",
+      "ammoType": "9mm",
+      "slotType": "primary",
+      "tier": 2,
+      "dmg": 31,
+      "hsMult": 1.85,
+      "rate": 0.056,
+      "mag": 25,
+      "reload": 1.75,
+      "speed": 130,
+      "drop": 8.2,
+      "auto": true,
+      "pellets": 1,
+      "spreadHip": 0.026,
+      "spreadAds": 0.007,
+      "recoilP": 0.013,
+      "recoilY": 0.011,
+      "adsFov": 56,
+      "range": 110,
+      "color": 4674921,
+      "sound": "smg"
+    },
+    "ump45": {
+      "id": "ump45",
+      "name": "UMP45",
+      "ammoType": "9mm",
+      "slotType": "primary",
+      "tier": 2,
+      "dmg": 40,
+      "hsMult": 1.85,
+      "rate": 0.092,
+      "mag": 25,
+      "reload": 2,
+      "speed": 140,
+      "drop": 7.4,
+      "auto": true,
+      "pellets": 1,
+      "spreadHip": 0.024,
+      "spreadAds": 0.006,
+      "recoilP": 0.014,
+      "recoilY": 0.009,
+      "adsFov": 54,
+      "range": 130,
+      "color": 3359061,
+      "sound": "smg"
+    },
+    "m416": {
+      "id": "m416",
+      "name": "M416",
+      "ammoType": "556",
+      "slotType": "primary",
+      "tier": 3,
+      "dmg": 41,
+      "hsMult": 2.35,
+      "rate": 0.086,
+      "mag": 30,
+      "reload": 1.95,
+      "speed": 195,
+      "drop": 5,
+      "auto": true,
+      "pellets": 1,
+      "spreadHip": 0.028,
+      "spreadAds": 0.0038,
+      "recoilP": 0.017,
+      "recoilY": 0.009,
+      "adsFov": 48,
+      "range": 210,
+      "color": 1976635,
+      "sound": "ar556"
+    },
+    "scarl": {
+      "id": "scarl",
+      "name": "SCAR-L",
+      "ammoType": "556",
+      "slotType": "primary",
+      "tier": 3,
+      "dmg": 41,
+      "hsMult": 2.35,
+      "rate": 0.096,
+      "mag": 30,
+      "reload": 2.05,
+      "speed": 190,
+      "drop": 5.2,
+      "auto": true,
+      "pellets": 1,
+      "spreadHip": 0.027,
+      "spreadAds": 0.004,
+      "recoilP": 0.016,
+      "recoilY": 0.008,
+      "adsFov": 48,
+      "range": 205,
+      "color": 10576391,
+      "sound": "ar556"
+    },
+    "akm": {
+      "id": "akm",
+      "name": "AKM",
+      "ammoType": "762",
+      "slotType": "primary",
+      "tier": 3,
+      "dmg": 48,
+      "hsMult": 2.35,
+      "rate": 0.102,
+      "mag": 30,
+      "reload": 2.15,
+      "speed": 175,
+      "drop": 6,
+      "auto": true,
+      "pellets": 1,
+      "spreadHip": 0.032,
+      "spreadAds": 0.005,
+      "recoilP": 0.025,
+      "recoilY": 0.014,
+      "adsFov": 48,
+      "range": 195,
+      "color": 8138002,
+      "sound": "ar762"
+    },
+    "kar98k": {
+      "id": "kar98k",
+      "name": "KAR98K",
+      "ammoType": "762",
+      "slotType": "primary",
+      "tier": 4,
+      "dmg": 79,
+      "hsMult": 2.5,
+      "rate": 1.45,
+      "mag": 5,
+      "reload": 2.5,
+      "speed": 235,
+      "drop": 3.8,
+      "auto": false,
+      "pellets": 1,
+      "spreadHip": 0.045,
+      "spreadAds": 0.0012,
+      "recoilP": 0.048,
+      "recoilY": 0.01,
+      "adsFov": 26,
+      "range": 290,
+      "color": 7421714,
+      "sound": "sniper"
+    },
+    "awm": {
+      "id": "awm",
+      "name": "AWM",
+      "ammoType": "300",
+      "slotType": "primary",
+      "tier": 5,
+      "dmg": 108,
+      "hsMult": 2.5,
+      "rate": 1.55,
+      "mag": 5,
+      "reload": 2.65,
+      "speed": 300,
+      "drop": 2.1,
+      "auto": false,
+      "pellets": 1,
+      "spreadHip": 0.045,
+      "spreadAds": 0.0008,
+      "recoilP": 0.056,
+      "recoilY": 0.01,
+      "adsFov": 16,
+      "range": 340,
+      "color": 4153874,
+      "sound": "awm"
+    }
+  },
+  "ammoPacks": {
+    "300": {
+      "id": "300",
+      "name": ".300 Magnum",
+      "qty": 10,
+      "color": 3718648
+    },
+    "556": {
+      "id": "556",
+      "name": "5.56mm Ammo",
+      "qty": 30,
+      "color": 8702998
+    },
+    "762": {
+      "id": "762",
+      "name": "7.62mm Ammo",
+      "qty": 30,
+      "color": 16347926
+    },
+    "9mm": {
+      "id": "9mm",
+      "name": "9mm Ammo",
+      "qty": 30,
+      "color": 16436245
+    },
+    "12g": {
+      "id": "12g",
+      "name": "12 Gauge",
+      "qty": 10,
+      "color": 15680580
+    }
+  },
+  "scopes": {
+    "iron": {
+      "id": "iron",
+      "name": "IRON",
+      "fov": 56,
+      "rank": 0,
+      "label": "IRON"
+    },
+    "reddot": {
+      "id": "reddot",
+      "name": "RED DOT",
+      "fov": 46,
+      "rank": 1,
+      "label": "RD"
+    },
+    "scope2x": {
+      "id": "scope2x",
+      "name": "2X SCOPE",
+      "fov": 35,
+      "rank": 2,
+      "label": "2X"
+    },
+    "scope4x": {
+      "id": "scope4x",
+      "name": "4X ACOG",
+      "fov": 22,
+      "rank": 3,
+      "label": "4X"
+    },
+    "scope8x": {
+      "id": "scope8x",
+      "name": "8X SCOPE",
+      "fov": 12,
+      "rank": 4,
+      "label": "8X"
+    }
+  },
+  "meds": {
+    "bandage": {
+      "id": "bandage",
+      "name": "Bandage",
+      "time": 2.2,
+      "hp": 15,
+      "cap": 75,
+      "boost": 0,
+      "color": 14870768
+    },
+    "firstaid": {
+      "id": "firstaid",
+      "name": "First Aid Kit",
+      "time": 4,
+      "hp": 75,
+      "cap": 75,
+      "boost": 0,
+      "color": 2278750
+    },
+    "medkit": {
+      "id": "medkit",
+      "name": "Med Kit",
+      "time": 5.5,
+      "hp": 100,
+      "cap": 100,
+      "boost": 0,
+      "color": 1096065
+    },
+    "energydrink": {
+      "id": "energydrink",
+      "name": "Energy Drink",
+      "time": 2.4,
+      "hp": 0,
+      "cap": 100,
+      "boost": 40,
+      "color": 3718648
+    },
+    "painkiller": {
+      "id": "painkiller",
+      "name": "Painkiller",
+      "time": 3.5,
+      "hp": 0,
+      "cap": 100,
+      "boost": 60,
+      "color": 16096779
+    }
+  },
+  "throwables": {
+    "frag": {
+      "id": "frag",
+      "name": "Frag Grenade",
+      "fuse": 2.6,
+      "radius": 10.5,
+      "dmg": 118,
+      "color": 5078031
+    },
+    "smoke": {
+      "id": "smoke",
+      "name": "Smoke Grenade",
+      "fuse": 2,
+      "radius": 7.5,
+      "duration": 18,
+      "color": 9741240
+    },
+    "flash": {
+      "id": "flash",
+      "name": "Stun Grenade",
+      "fuse": 1.8,
+      "radius": 14,
+      "color": 16317180
+    }
+  },
+  "armorReduce": [
+    0,
+    0.3,
+    0.4,
+    0.55
+  ],
+  "helmMaxHp": [
+    0,
+    80,
+    150,
+    230
+  ],
+  "vestMaxHp": [
+    0,
+    200,
+    220,
+    250
+  ],
+  "bagExtraCap": [
+    0,
+    60,
+    120,
+    190
+  ],
+  "zonePhases": [
+    {
+      "wait": 22,
+      "targetR": 92,
+      "speed": 4.5,
+      "dps": 1.6
+    },
+    {
+      "wait": 18,
+      "targetR": 56,
+      "speed": 4.2,
+      "dps": 3.2
+    },
+    {
+      "wait": 16,
+      "targetR": 32,
+      "speed": 3.8,
+      "dps": 5.5
+    },
+    {
+      "wait": 14,
+      "targetR": 17,
+      "speed": 3.2,
+      "dps": 8.5
+    },
+    {
+      "wait": 12,
+      "targetR": 8,
+      "speed": 2.6,
+      "dps": 12
+    },
+    {
+      "wait": 10,
+      "targetR": 0.5,
+      "speed": 2.2,
+      "dps": 18
+    }
+  ]
+}
